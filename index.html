@@ -502,15 +502,59 @@ body.pdo{overflow:hidden}
 .wc .wpan .wtop small{margin-top:6px}
 .wc .wpan .wbt span:first-child{font-size:12px;letter-spacing:.16em;font-weight:700}
 @media (prefers-reduced-motion:reduce){.kb,.wc:hover .kb{transition:none}}
+@media (max-width:1040px){.pl a{padding:0 10px;font-size:12px}}
+.fss{position:relative;overflow:hidden;background:radial-gradient(circle at 10% 6%,rgba(124,92,255,.3),transparent 46%),radial-gradient(circle at 92% 94%,rgba(255,77,157,.22),transparent 46%),#0a0816;color:#fff;padding:120px 8vw}
+.fss::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.11) 1px,transparent 1px);background-size:30px 30px;-webkit-mask-image:radial-gradient(ellipse at 50% 35%,#000 20%,transparent 78%);mask-image:radial-gradient(ellipse at 50% 35%,#000 20%,transparent 78%)}
+.fsi{position:relative;z-index:1;max-width:1240px;margin:0 auto}
+.fss .k{color:#c4b5fd}
+.fss h2{margin:0;font-size:clamp(40px,6vw,96px);font-weight:800;letter-spacing:-.045em;line-height:1}
+.fsp{margin:16px 0 26px;font-size:19px;color:#cfc9ee;max-width:600px}
+.fsl{display:flex;flex-wrap:wrap;gap:10px 28px;margin-bottom:40px;font-size:13px;font-weight:600;color:#b9b2de}
+.fsl span{display:inline-flex;align-items:center;gap:10px}
+.fsl i{display:block;width:36px;height:18px;border-radius:99px}
+.fsl .on i{background:#ffd23f;box-shadow:0 0 0 2px #fff}
+.fsl .off i{border:2px dashed #c4b5fd}
+.fsg{display:grid;grid-template-columns:repeat(6,1fr);gap:22px}
+.fsz{position:relative;padding:26px 24px 30px;border-radius:28px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.12)}
+.fsz:nth-child(1){grid-column:span 4}.fsz:nth-child(n+2){grid-column:span 2}
+.fsh{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.fsh b{font-size:21px;letter-spacing:-.025em}
+.fsh em{font-style:normal;font-size:12px;font-weight:800;letter-spacing:.2em;color:#a78bfa}
+.fssub{margin:6px 0 22px;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#9d97c8}
+.fsf{display:flex;flex-wrap:wrap;gap:16px 12px;align-items:center;margin:0;padding:8px 2px 4px;list-style:none}
+.fst{position:relative;cursor:default;filter:drop-shadow(2px 0 0 #fff) drop-shadow(-2px 0 0 #fff) drop-shadow(0 2px 0 #fff) drop-shadow(0 -2px 0 #fff) drop-shadow(0 9px 10px rgba(0,0,0,.5));opacity:0;transform:scale(.6) rotate(calc(var(--r)*3))}
+.fss.in .fst{opacity:1;transform:rotate(var(--r)) translateY(var(--y));transition:opacity .4s var(--d),transform .65s cubic-bezier(.3,1.6,.5,1) var(--d)}
+.fss.in.done .fst{transition-delay:0s}
+.fss.in .fst:hover{transform:rotate(0deg) translateY(-6px) scale(1.12);z-index:4;transition-delay:0s}
+.fst .si{position:relative;display:block;white-space:nowrap;padding:10px 20px;background:var(--b);color:#1b1030;font-weight:800;font-size:15px;line-height:1.1;letter-spacing:-.01em;animation:fsfl 7s ease-in-out infinite;animation-delay:var(--a)}
+.fst:hover .si{animation-play-state:paused}
+@keyframes fsfl{50%{transform:translateY(-5px) rotate(.8deg)}}
+.fst .si::before{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(135deg,rgba(255,255,255,.45),rgba(255,255,255,0) 45%);pointer-events:none}
+.sh-pill .si{border-radius:999px;padding:10px 22px}
+.sh-b1 .si{border-radius:62% 38% 55% 45%/48% 58% 42% 52%;padding:15px 26px}
+.sh-b2 .si{border-radius:40% 60% 45% 55%/58% 42% 58% 42%;padding:15px 26px}
+.sh-b3 .si{border-radius:55% 45% 38% 62%/50% 56% 44% 50%;padding:14px 26px}
+.sh-sq .si{border-radius:30%;padding:16px 22px}
+.sh-circ .si{display:grid;place-items:center;border-radius:50%;min-width:66px;aspect-ratio:1;padding:12px}
+.sh-ticket .si{padding:11px 26px;clip-path:polygon(0 0,100% 0,100% 33%,calc(100% - 8px) 50%,100% 67%,100% 100%,0 100%,0 67%,8px 50%,0 33%)}
+.sh-flag .si{padding:11px 30px 11px 18px;clip-path:polygon(0 0,calc(100% - 15px) 0,100% 50%,calc(100% - 15px) 100%,0 100%)}
+.sh-fold .si{padding:11px 24px 11px 18px;clip-path:polygon(0 0,calc(100% - 16px) 0,100% 16px,100% 100%,0 100%)}
+.sh-tape .si{padding:11px 26px;background:repeating-linear-gradient(45deg,rgba(255,255,255,.3) 0 7px,rgba(255,255,255,0) 7px 14px),var(--b);clip-path:polygon(0 0,100% 0,98% 25%,100% 50%,98% 75%,100% 100%,0 100%,2% 75%,0 50%,2% 25%)}
+.fst.off{filter:none}
+.fst.off .si{background:rgba(255,255,255,.04);border:2px dashed var(--b);color:var(--b)}
+.fst.off .si::before{display:none}
+@media (max-width:1040px){.fsg{grid-template-columns:repeat(2,1fr)}.fsz:nth-child(n){grid-column:auto}.fsz:nth-child(1){grid-column:1/-1}}
+@media (max-width:700px){.fss{padding:84px 22px}.fsg{grid-template-columns:1fr}.fsz:nth-child(n){grid-column:auto}.fsz{padding:22px 18px 26px}.fst .si{font-size:14px}}
+@media (prefers-reduced-motion:reduce){.fst,.fss.in .fst{opacity:1;transform:rotate(var(--r));transition:none}.fst .si{animation:none}}
 </style>
 </head>
 <body class="ld">
 <div id="pre"><div class="bl"></div><b>SohaN</b></div>
 <header class="nb"><a class="lg" href="#home">SohaN<i></i></a>
-<nav class="pl" aria-label="Sections"><a class="on" href="#home">Home</a><a href="#about">About me</a><a href="#experience">Journey</a><a href="#works">Works</a><a href="#achievements">Achievements</a><a href="#contact">Contact</a></nav>
+<nav class="pl" aria-label="Sections"><a class="on" href="#home">Home</a><a href="#about">About me</a><a href="#skills">Skills</a><a href="#experience">Journey</a><a href="#works">Works</a><a href="#achievements">Achievements</a><a href="#contact">Contact</a></nav>
 <div class="so"><a href="#" aria-label="Facebook">Fb</a><a href="#" aria-label="LinkedIn">In</a><a href="#" aria-label="GitHub">Gh</a></div>
 <button class="mb" id="mb" aria-expanded="false">Menu</button></header>
-<nav class="mm" aria-label="Menu"><a href="#home">Home</a><a href="#about">About me</a><a href="#experience">Journey</a><a href="#works">Works</a><a href="#achievements">Achievements</a><a href="#contact">Contact</a></nav>
+<nav class="mm" aria-label="Menu"><a href="#home">Home</a><a href="#about">About me</a><a href="#skills">Skills</a><a href="#experience">Journey</a><a href="#works">Works</a><a href="#achievements">Achievements</a><a href="#contact">Contact</a></nav>
 <main>
 <section id="home" class="hd">
 <div class="hdi">
@@ -535,11 +579,22 @@ body.pdo{overflow:hidden}
 <div class="sk" id="sk" role="list" aria-label="Notes about SohaN"></div>
 <div class="abi"><h2 class="gt gl">ABOUT</h2><div class="card" id="cd"><div class="beam"></div><div class="cut ac" role="img" aria-label="Portrait of SohaN standing in a checked shirt over a black t-shirt"></div></div><h2 class="gt gr">ME</h2></div>
 </section>
+<section id="skills" class="fss"><div class="fsi">
+<div class="k">Skills &amp; Technologies</div><h2>What I work with</h2>
+<p class="fsp">Turning curiosity into ideas, and ideas into projects. These are the skills and tools I have actually used or am learning right now.</p>
+<div class="fsl" aria-hidden="true"><span class="on"><i></i>Hands-on or used in my projects</span><span class="off"><i></i>Still learning</span></div>
+<div class="fsg">
+<div class="fsz"><div class="fsh"><b>Web &amp; Frontend</b><em>01</em></div><p class="fssub">Hands-on</p><ul class="fsf"><li class="fst sh-b1" style="--b:#ffd23f;--r:-2.5deg;--y:-3px;--a:-2.4s;--d:0ms"><span class="si">HTML</span></li><li class="fst sh-ticket" style="--b:#5eead4;--r:-6.3deg;--y:-4px;--a:-2.2s;--d:70ms"><span class="si">CSS</span></li><li class="fst sh-flag" style="--b:#ff8fb1;--r:-6.2deg;--y:9px;--a:-1.3s;--d:140ms"><span class="si">JavaScript</span></li><li class="fst sh-b2" style="--b:#a78bfa;--r:-5.8deg;--y:6px;--a:-0.4s;--d:210ms"><span class="si">React</span></li><li class="fst sh-fold" style="--b:#7dd3fc;--r:-5.7deg;--y:6px;--a:-0.4s;--d:280ms"><span class="si">Responsive Design</span></li></ul></div>
+<div class="fsz"><div class="fsh"><b>Programming</b><em>02</em></div><p class="fssub">Learning &amp; developing</p><ul class="fsf"><li class="fst off sh-circ" style="--b:#bef264;--r:0.9deg;--y:0px;--a:-3.8s;--d:350ms"><span class="si">C</span></li><li class="fst off sh-b1" style="--b:#ff9f43;--r:1.2deg;--y:-6px;--a:-3.5s;--d:420ms"><span class="si">Python</span></li><li class="fst off sh-pill" style="--b:#f472b6;--r:-1.4deg;--y:0px;--a:-0.3s;--d:490ms"><span class="si">Data Structures &amp; Algorithms</span></li></ul></div>
+<div class="fsz"><div class="fsh"><b>AI &amp; Development Tools</b><em>03</em></div><p class="fssub">My building workflow</p><ul class="fsf"><li class="fst sh-ticket" style="--b:#67e8f9;--r:5.0deg;--y:2px;--a:-2.5s;--d:560ms"><span class="si">Google AI Studio</span></li><li class="fst sh-b3" style="--b:#fca5a5;--r:0.6deg;--y:2px;--a:-3.4s;--d:630ms"><span class="si">Claude</span></li><li class="fst sh-tape" style="--b:#c4b5fd;--r:2.5deg;--y:-4px;--a:-3.5s;--d:700ms"><span class="si">Prompt Engineering</span></li><li class="fst sh-b2" style="--b:#86efac;--r:1.9deg;--y:4px;--a:-0.6s;--d:770ms"><span class="si">Vibe Coding</span></li><li class="fst sh-flag" style="--b:#fbbf24;--r:3.0deg;--y:-6px;--a:-3.7s;--d:840ms"><span class="si">Git &amp; GitHub</span></li><li class="fst sh-sq" style="--b:#60a5fa;--r:-0.1deg;--y:6px;--a:-4.7s;--d:910ms"><span class="si">Vercel</span></li></ul></div>
+<div class="fsz"><div class="fsh"><b>Backend &amp; Database</b><em>04</em></div><p class="fssub">Used in my projects</p><ul class="fsf"><li class="fst sh-b1" style="--b:#fb7185;--r:-0.5deg;--y:7px;--a:-2.2s;--d:980ms"><span class="si">Supabase</span></li><li class="fst sh-fold" style="--b:#2dd4bf;--r:-3.5deg;--y:-2px;--a:-4.2s;--d:1050ms"><span class="si">Authentication</span></li><li class="fst sh-tape" style="--b:#d9f99d;--r:-3.6deg;--y:2px;--a:-3.2s;--d:1120ms"><span class="si">Database Management</span></li><li class="fst sh-flag" style="--b:#fdba74;--r:5.3deg;--y:7px;--a:-1.7s;--d:1190ms"><span class="si">API Integration</span></li><li class="fst sh-ticket" style="--b:#e879f9;--r:6.7deg;--y:-4px;--a:-3.1s;--d:1260ms"><span class="si">Express.js</span></li></ul></div>
+<div class="fsz"><div class="fsh"><b>Personal &amp; Creative Skills</b><em>05</em></div><p class="fssub">How I work</p><ul class="fsf"><li class="fst sh-b2" style="--b:#a5f3fc;--r:-4.7deg;--y:3px;--a:-0.9s;--d:1330ms"><span class="si">Problem Solving</span></li><li class="fst sh-tape" style="--b:#fde68a;--r:-0.2deg;--y:-6px;--a:-5.8s;--d:1400ms"><span class="si">Creative Thinking</span></li><li class="fst sh-pill" style="--b:#f0abfc;--r:-5.9deg;--y:3px;--a:-2.0s;--d:1470ms"><span class="si">Teamwork</span></li><li class="fst sh-fold" style="--b:#93c5fd;--r:-2.1deg;--y:8px;--a:-3.5s;--d:1540ms"><span class="si">Communication</span></li><li class="fst sh-b3" style="--b:#bbf7d0;--r:-0.6deg;--y:-5px;--a:-5.7s;--d:1600ms"><span class="si">Leadership</span></li><li class="fst sh-ticket" style="--b:#fecaca;--r:-0.4deg;--y:-5px;--a:-0.4s;--d:1600ms"><span class="si">Project Planning</span></li><li class="fst sh-flag" style="--b:#99f6e4;--r:2.8deg;--y:7px;--a:-1.7s;--d:1600ms"><span class="si">Continuous Learning</span></li></ul></div>
+</div></div></section>
 <section id="experience" class="pin ex"><div class="st"><div class="bgt" id="bgt">IDEAS INTO PROJECTS</div>
 <div class="trk" id="xt">
 <div class="p0"><div class="k">Education &amp; Experience</div><h2 class="gt">WHERE<br>I’VE BEEN</h2><p>My education, work and the communities that shaped how I learn and build.</p></div>
 <article class="xc"><span class="pillb">EDUCATION</span><h3>B.Sc. in CSE</h3><small>DAFFODIL INTERNATIONAL UNIVERSITY (DIU) · SEPTEMBER 2026 — PRESENT</small><p>Bachelor of Science (B.Sc.) in Computer Science and Engineering. Undergraduate student, expected graduation 2030.</p></article>
-<article class="xc"><span class="pillb">EXPERIENCE</span><h3>Frontend Developer</h3><small>UDDAKTAYON · [YEAR] — PRESENT</small><p>[One or two lines about what you build and deliver there.]</p></article>
+<article class="xc"><span class="pillb">EXPERIENCE</span><h3>Frontend Developer</h3><small>AT AN IT COMPANY</small><p>Worked as a frontend developer at an IT company, building web interfaces.</p></article>
 <article class="xc"><span class="pillb">COMMUNITY</span><h3>CSE ELITE</h3><small>COMMUNITY ORGANIZER</small><p>Running a student learning community of about 50 members for coding, DSA and competitive programming.</p></article>
 <div style="flex:0 0 6vw"></div>
 </div></div></section>
@@ -581,7 +636,7 @@ body.pdo{overflow:hidden}
 <p class="cs" id="cs" role="status" aria-live="polite"></p>
 </form>
 </div>
-<div class="ft"><span>© 2026 SohaN</span><nav aria-label="Footer"><a href="#about">About</a><a href="#experience">Journey</a><a href="#works">Works</a><a href="#achievements">Achievements</a></nav><a class="top" href="#home">Back to top ↑</a></div>
+<div class="ft"><span>© 2026 SohaN</span><nav aria-label="Footer"><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Journey</a><a href="#works">Works</a><a href="#achievements">Achievements</a></nav><a class="top" href="#home">Back to top ↑</a></div>
 </section>
 </main>
 <script>
@@ -598,7 +653,7 @@ function mo(o){body.classList.toggle('mo',o);mb.setAttribute('aria-expanded',o);
 mb.onclick=function(){mo(!body.classList.contains('mo'));};
 $$('.mm a').forEach(function(a){a.onclick=function(){mo(false);};});
 addEventListener('keydown',function(e){if(e.key==='Escape')mo(false);});
-var secs=['home','about','experience','works','achievements','contact'].map(function(i){return document.getElementById(i);});
+var secs=['home','about','skills','experience','works','achievements','contact'].map(function(i){return document.getElementById(i);});
 var ex=$('#experience'),xt=$('#xt'),bgt=$('#bgt'),wk=$('#works'),cards=$$('.wc'),cn=$('#cn'),ci=$('#ci'),ab=$('#about'),cd=$('#cd'),gl=$('.gl'),gr=$('.gr'),pf=$('#pf'),hd=$('#home'),ch=$('#ch'),mx=0,my=0;
 function P(el){var h=el.offsetHeight-innerHeight;if(h<=0)return 0;return Math.max(0,Math.min(1,-el.getBoundingClientRect().top/h));}
 function upd(){
@@ -664,7 +719,7 @@ else new IntersectionObserver(function(e){run=e[0].isIntersecting;if(run)loop();
 </script>
 <script>
 (function(){
-var ids=['home','about','experience','works','achievements','contact'],depth=0,cur='';
+var ids=['home','about','skills','experience','works','achievements','contact'],depth=0,cur='';
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a)return;var h=a.getAttribute('href');if(h.length>1&&h!==location.hash)depth++;});
 function back(){if(depth>0){depth--;history.back();}}
 addEventListener('keydown',function(e){if(e.key!=='Backspace')return;var t=e.target,n=t&&t.tagName;if(n==='INPUT'||n==='TEXTAREA'||n==='SELECT'||(t&&t.isContentEditable))return;if(depth>0){e.preventDefault();back();}});
@@ -911,6 +966,10 @@ addEventListener('keydown',function(e){if(e.key==='Escape'&&cur)req();});
 route();
 })();
 </script>
+<script>
+(function(){var s=document.getElementById('skills');if(!s)return;
+new IntersectionObserver(function(e,o){if(e[0].isIntersecting){s.classList.add('in');setTimeout(function(){s.classList.add('done');},2600);o.disconnect();}},{threshold:.12}).observe(s);})();
+</script>
 <div class="lb2" id="lb" role="dialog" aria-modal="true" aria-label="Certificate viewer" aria-hidden="true"><button class="lbx" id="lbx" type="button" aria-label="Close certificate">✕</button><img id="lbi" alt=""></div>
 <script>
 (function(){var lb=document.getElementById('lb'),im=document.getElementById('lbi'),cl=document.getElementById('lbx'),last=null;
@@ -922,4 +981,3 @@ addEventListener('keydown',function(e){if(e.key==='Escape'&&lb.classList.contain
 </script>
 </body>
 </html>
-
