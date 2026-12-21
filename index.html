@@ -842,9 +842,14 @@ x.moveTo(q[0],q[1]);x.lineTo(nx,ny);q[0]=nx;q[1]=ny;
 if(nx<0||nx>W||ny<0||ny>H||Math.random()<.004){q[0]=Math.random()*W;q[1]=Math.random()*H;}}
 x.stroke();}
 tt+=.01;}
-function loop(){if(!run)return;step();requestAnimationFrame(loop);}
+var inView=false,frameId=0,generation=0;
+function loop(token){if(!run||token!==generation)return;step();frameId=requestAnimationFrame(function(){loop(token);});}
+function sync(){var next=inView&&!document.hidden;if(next&&!run){run=true;var token=++generation;frameId=requestAnimationFrame(function(){loop(token);});}else if(!next&&run){run=false;generation++;cancelAnimationFrame(frameId);}}
 if(reduce){for(var j=0;j<140;j++)step();}
-else new IntersectionObserver(function(e){run=e[0].isIntersecting;if(run)loop();}).observe(ab);
+else{
+new IntersectionObserver(function(e){inView=e[0].isIntersecting;sync();}).observe(ab);
+document.addEventListener('visibilitychange',sync);
+}
 }
 })();
 </script>
