@@ -1,0 +1,53 @@
+# Sohan Ali
+
+> Personal portfolio of Sohan Ali, a Computer Science and Engineering student at Daffodil International University in Bangladesh.
+
+This site presents Sohan's background, skills, education, experience, selected projects, competition participation, and contact information. The site is written in English.
+
+## About
+
+Sohan is an undergraduate Computer Science and Engineering student at Daffodil International University. The portfolio describes his interest in technology, hands-on learning, creative experimentation, and building practical projects.
+
+## Skills and topics
+
+The portfolio lists experience or current learning across HTML, CSS, JavaScript, React, C, Python, data structures and algorithms, Supabase, authentication, database management, API integration, Express.js, Google AI Studio, AI-assisted development, Git, GitHub, and Vercel. The site distinguishes between tools used in projects and topics still being learned.
+
+## Selected projects
+
+### Pragati
+
+- Website: https://pragatii.vercel.app/
+- Portfolio project page: https://www.sohan25.me/#pragati
+- A skill and growth platform for students, featuring structured learning roadmaps, deadlines, progress tracking, challenges, learning resources, and AI-guided skill-gap analysis.
+- The portfolio describes its stack as React, Vite, Express, Supabase, and Google Gemini.
+
+### Parodorshi (পারদর্শী)
+
+- Website: https://parodorshhi.vercel.app/
+- Portfolio project page: https://www.sohan25.me/#parodorshi
+- A free-first learning resource platform for Bangladeshi students, organized around classes, groups, subjects, chapters, notes, books, question papers, and video classes.
+- The portfolio describes its stack as Google AI Studio, Supabase, and Vercel.
+
+### TenderPack
+
+- Website: https://tenderpack00.vercel.app/
+- A browser-based tool for checking tender documents and generating tender packages, with English and Bangla support, as described in the portfolio.
+
+## Education
+
+- B.Sc. in Computer Science and Engineering, Daffodil International University.
+- Undergraduate study began in September 2026; expected graduation is 2030, according to the portfolio.
+
+## Competition participation
+
+The portfolio lists participation in AI Dev Fest 2026 Vibe Coding Competition and Sustainable Project Competition 2026 at Daffodil International University.
+
+## Contact
+
+- Website: https://www.sohan25.me/
+- GitHub: https://github.com/akrsohan
+- Email: mdsohanali636@gmail.com
+
+## Usage note
+
+Use this file as a concise orientation to the public portfolio. For current details, prefer the corresponding pages and links on the website. Do not infer unlisted credentials, employment, awards, or project capabilities.
