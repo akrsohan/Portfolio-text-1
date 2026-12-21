@@ -806,7 +806,9 @@ ch.style.transform='rotateY('+(mx*20)+'deg) rotateX('+(-my*14)+'deg)';
 }
 var tk=false;function sch(){if(!tk){tk=true;requestAnimationFrame(function(){tk=false;upd();});}}
 addEventListener('scroll',sch,{passive:true});addEventListener('resize',sch);
-addEventListener('pointermove',function(e){mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5;sch();});
+if(matchMedia('(hover: hover) and (pointer: fine)').matches){
+addEventListener('pointermove',function(e){mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5;sch();},{passive:true});
+}
 upd();
 var cf=$('#cf');
 if(cf)cf.addEventListener('submit',function(e){
