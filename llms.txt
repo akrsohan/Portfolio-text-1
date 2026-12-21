@@ -17,14 +17,14 @@ The portfolio lists experience or current learning across HTML, CSS, JavaScript,
 ### Pragati
 
 - Website: https://pragatii.vercel.app/
-- Portfolio project page: https://sohan25.me/#pragati
+- Portfolio project page: https://www.sohan25.me/#pragati
 - A skill and growth platform for students, featuring structured learning roadmaps, deadlines, progress tracking, challenges, learning resources, and AI-guided skill-gap analysis.
 - The portfolio describes its stack as React, Vite, Express, Supabase, and Google Gemini.
 
 ### Parodorshi (পারদর্শী)
 
 - Website: https://parodorshhi.vercel.app/
-- Portfolio project page: https://sohan25.me/#parodorshi
+- Portfolio project page: https://www.sohan25.me/#parodorshi
 - A free-first learning resource platform for Bangladeshi students, organized around classes, groups, subjects, chapters, notes, books, question papers, and video classes.
 - The portfolio describes its stack as Google AI Studio, Supabase, and Vercel.
 
@@ -44,7 +44,7 @@ The portfolio lists participation in AI Dev Fest 2026 Vibe Coding Competition an
 
 ## Contact
 
-- Website: https://sohan25.me/
+- Website: https://www.sohan25.me/
 - GitHub: https://github.com/akrsohan
 - Email: mdsohanali636@gmail.com
 
