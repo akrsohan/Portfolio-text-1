@@ -976,8 +976,16 @@ if(ok){els.forEach(function(el,i){el.style.left=(pos[i][0]+gp/2)+'px';el.style.t
 ab.style.minHeight=(H+130)+'px';}
 busy=true;window.dispatchEvent(new Event('resize'));busy=false;
 }
-addEventListener('resize',function(){if(busy)return;clearTimeout(tm);tm=setTimeout(layout,200);});
-layout();addEventListener('load',layout);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(layout);
+var layoutStarted=false;
+function startLayout(){
+if(layoutStarted)return;layoutStarted=true;
+function ready(){addEventListener('resize',function(){if(busy)return;clearTimeout(tm);tm=setTimeout(layout,200);});layout();}
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(ready);else ready();
+}
+if('IntersectionObserver' in window){
+var layoutObserver=new IntersectionObserver(function(entries,observer){if(entries[0].isIntersecting){observer.disconnect();startLayout();}},{rootMargin:'800px 0px'});
+layoutObserver.observe(ab);
+}else startLayout();
 new IntersectionObserver(function(e,o){if(e[0].isIntersecting){sk.classList.add('in');setTimeout(function(){sk.classList.add('done');},2600);o.disconnect();}},{threshold:.12}).observe(ab);
 })();
 </script>
