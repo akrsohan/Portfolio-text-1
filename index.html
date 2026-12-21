@@ -756,7 +756,7 @@ body.pdo{overflow:hidden}
 <div class="tl"><div class="ch" id="ch" data-t="LET’S&#10;TALK">LET’S<br>TALK</div></div>
 <p class="cp">Have a project, an idea or an opportunity in mind? Send me a message and I’ll get back to you.</p>
 <ul class="ci"><li><span>Email</span><a href="mailto:mdsohanali636@gmail.com">mdsohanali636@gmail.com</a></li><li><span>Phone</span><a href="tel:+8801328913290">+880 1328 913290</a></li><li><span>WhatsApp</span><a href="https://wa.me/8801328913290" target="_blank" rel="noopener">+880 1328 913290</a></li><li><span>Based in</span>Bangladesh · GMT+6</li><li><span>Studying</span>Computer Science &amp; Engineering</li></ul>
-<div class="dock"><a href="#" aria-label="Fb (Facebook)">Fb</a><a href="#" aria-label="In (LinkedIn)">In</a><a href="#" aria-label="Gh (GitHub)">Gh</a><a href="mailto:mdsohanali636@gmail.com" aria-label="Email">@</a><a href="https://wa.me/8801328913290" target="_blank" rel="noopener" aria-label="WhatsApp">Wa</a></div>
+<div class="dock"><a href="#" aria-label="Fb (Facebook)">Fb</a><a href="#" aria-label="In (LinkedIn)">In</a><a href="#" aria-label="Gh (GitHub)">Gh</a><a href="mailto:mdsohanali636@gmail.com" aria-label="@">@</a><a href="https://wa.me/8801328913290" target="_blank" rel="noopener" aria-label="Wa">Wa</a></div>
 </div>
 <form class="cf" id="cf">
 <label>Your name<input name="name" type="text" placeholder="Your name" autocomplete="name" required></label>
@@ -949,7 +949,7 @@ function rng(a){return function(){a|=0;a=a+0x6D2B79F5|0;var t=Math.imul(a^a>>>15
 N.forEach(function(n,i){
 var el=document.createElement('article');el.className='nt n-'+n[0];el.setAttribute('role','listitem');
 el.style.cssText='--w:'+n[3]+'px;--r:'+n[4]+'deg;--d:'+(i*130)+'ms';
-el.innerHTML='<div class="pp">'+(n[1]?'<h3>'+n[1]+'</h3>':'')+'<p>'+n[2]+'</p></div>';
+el.innerHTML='<div class="pp">'+(n[1]?'<div class="note-heading" role="heading" aria-level="3">'+n[1]+'</div>':'')+'<p>'+n[2]+'</p></div>';
 sk.appendChild(el);});
 var busy=false,tm=0;
 function layout(){
