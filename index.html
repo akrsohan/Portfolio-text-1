@@ -635,51 +635,137 @@ body.pdo{overflow:hidden}
 .wc .wpan .wbt span:first-child{font-size:12px;letter-spacing:.16em;font-weight:700}
 @media (prefers-reduced-motion:reduce){.kb,.wc:hover .kb{transition:none}}
 @media (max-width:1040px){.pl a{padding:0 10px;font-size:12px}}
-.fss{position:relative;overflow:hidden;background:radial-gradient(circle at 10% 6%,rgba(124,92,255,.3),transparent 46%),radial-gradient(circle at 92% 94%,rgba(255,77,157,.22),transparent 46%),#0a0816;color:#fff;padding:120px 8vw;content-visibility:auto;contain-intrinsic-size:auto 900px}
-.fss::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.11) 1px,transparent 1px);background-size:30px 30px;-webkit-mask-image:radial-gradient(ellipse at 50% 35%,#000 20%,transparent 78%);mask-image:radial-gradient(ellipse at 50% 35%,#000 20%,transparent 78%)}
-.fsi{position:relative;z-index:1;max-width:1240px;margin:0 auto}
-.fss .k{color:#c4b5fd}
-.fss h2{margin:0;font-size:clamp(40px,6vw,96px);font-weight:800;letter-spacing:-.045em;line-height:1}
-.fsp{margin:16px 0 26px;font-size:19px;color:#cfc9ee;max-width:600px}
-.fsl{display:flex;flex-wrap:wrap;gap:10px 28px;margin-bottom:40px;font-size:13px;font-weight:600;color:#b9b2de}
-.fsl span{display:inline-flex;align-items:center;gap:10px}
-.fsl i{display:block;width:36px;height:18px;border-radius:99px}
-.fsl .on i{background:#ffd23f;box-shadow:0 0 0 2px #fff}
-.fsl .off i{border:2px dashed #c4b5fd}
-.fsg{display:grid;grid-template-columns:repeat(6,1fr);gap:22px}
-.fsz{position:relative;padding:26px 24px 30px;border-radius:28px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.12);contain:layout style}
-.fsz:nth-child(1){grid-column:span 4}.fsz:nth-child(n+2){grid-column:span 2}
-.fsh{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
-.fsh b{font-size:21px;letter-spacing:-.025em}
-.fsh em{font-style:normal;font-size:12px;font-weight:800;letter-spacing:.2em;color:#a78bfa}
-.fssub{margin:6px 0 22px;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#9d97c8}
-.fsf{display:flex;flex-wrap:wrap;gap:16px 12px;align-items:center;margin:0;padding:8px 2px 4px;list-style:none}
-.fst{position:relative;cursor:default;opacity:0;transform:scale(.6) rotate(calc(var(--r)*3));contain:layout style}
-.fss.in .fst{opacity:1;transform:rotate(var(--r)) translateY(var(--y));transition:opacity .4s var(--d),transform .65s cubic-bezier(.3,1.6,.5,1) var(--d)}
-.fss.in.done .fst{transition-delay:0s}
-.fss.in .fst:hover{transform:rotate(0deg) translateY(-6px) scale(1.12);z-index:4;transition-delay:0s}
-.fst .si{position:relative;display:block;white-space:nowrap;padding:10px 20px;background:var(--b);color:#1b1030;font-weight:800;font-size:15px;line-height:1.1;letter-spacing:-.01em;border:2px solid #fff;box-shadow:0 7px 14px rgba(0,0,0,.38);animation:fsfl 7s ease-in-out infinite;animation-delay:var(--a)}
-.fst:not(.off) .si{animation-play-state:running}
-.fss:not(.in) .fst .si{animation-play-state:paused}
-.fst:hover .si{animation-play-state:paused}
-@keyframes fsfl{50%{transform:translateY(-5px) rotate(.8deg)}}
-.fst .si::before{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(135deg,rgba(255,255,255,.45),rgba(255,255,255,0) 45%);pointer-events:none}
-.sh-pill .si{border-radius:999px;padding:10px 22px}
-.sh-b1 .si{border-radius:62% 38% 55% 45%/48% 58% 42% 52%;padding:15px 26px}
-.sh-b2 .si{border-radius:40% 60% 45% 55%/58% 42% 58% 42%;padding:15px 26px}
-.sh-b3 .si{border-radius:55% 45% 38% 62%/50% 56% 44% 50%;padding:14px 26px}
-.sh-sq .si{border-radius:30%;padding:16px 22px}
-.sh-circ .si{display:grid;place-items:center;border-radius:50%;min-width:66px;aspect-ratio:1;padding:12px}
-.sh-ticket .si{padding:11px 26px;clip-path:polygon(0 0,100% 0,100% 33%,calc(100% - 8px) 50%,100% 67%,100% 100%,0 100%,0 67%,8px 50%,0 33%)}
-.sh-flag .si{padding:11px 30px 11px 18px;clip-path:polygon(0 0,calc(100% - 15px) 0,100% 50%,calc(100% - 15px) 100%,0 100%)}
-.sh-fold .si{padding:11px 24px 11px 18px;clip-path:polygon(0 0,calc(100% - 16px) 0,100% 16px,100% 100%,0 100%)}
-.sh-tape .si{padding:11px 26px;background:repeating-linear-gradient(45deg,rgba(255,255,255,.3) 0 7px,rgba(255,255,255,0) 7px 14px),var(--b);clip-path:polygon(0 0,100% 0,98% 25%,100% 50%,98% 75%,100% 100%,0 100%,2% 75%,0 50%,2% 25%)}
-.fst.off{filter:none}
-.fst.off .si{background:rgba(255,255,255,.04);border:2px dashed var(--b);color:var(--b);box-shadow:none}
-.fst.off .si::before{display:none}
-@media (max-width:1040px){.fsg{grid-template-columns:repeat(2,1fr)}.fsz:nth-child(n){grid-column:auto}.fsz:nth-child(1){grid-column:1/-1}}
-@media (max-width:700px){.fss{padding:84px 22px}.fsg{grid-template-columns:1fr}.fsz:nth-child(n){grid-column:auto}.fsz{padding:22px 18px 26px}.fst .si{font-size:14px}}
-@media (prefers-reduced-motion:reduce){.fst,.fss.in .fst{opacity:1;transform:rotate(var(--r));transition:none}.fst .si{animation:none}}
+/* SKILLS v14 B&W: Monochrome 3D Scroll Showcase & Real Logo Grid */
+.sk3d{position:relative;overflow:hidden;overflow:clip;background:radial-gradient(ellipse 68% 48% at 50% 34%,rgba(255,255,255,.11),transparent 68%),radial-gradient(ellipse 40% 34% at 14% 72%,rgba(255,255,255,.055),transparent 64%),radial-gradient(ellipse 40% 34% at 86% 68%,rgba(255,255,255,.055),transparent 64%),#050505;color:#fff;padding:118px 6vw 110px;border-block:1px solid rgba(255,255,255,.09);content-visibility:auto;contain-intrinsic-size:auto 1180px;--spx:50%;--spy:40%}
+.sk3d::before{content:"";position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:64px 64px;-webkit-mask-image:radial-gradient(ellipse 75% 65% at 50% 42%,#000 18%,transparent 78%);mask-image:radial-gradient(ellipse 75% 65% at 50% 42%,#000 18%,transparent 78%)}
+.sk3d-in{position:relative;z-index:2;max-width:1280px;margin:0 auto}
+.sk3d-head{text-align:center;max-width:720px;margin:0 auto 44px}
+.sk3d-ey{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.05);font-size:11px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:#d4d4d8;margin-bottom:16px}
+.sk3d-ey i{width:6px;height:6px;border-radius:50%;background:#fff}
+.sk3d h2{margin:0;font-size:clamp(38px,5.6vw,78px);font-weight:800;letter-spacing:-.045em;line-height:.98;background:linear-gradient(180deg,#fff 0%,#8d8d94 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sk3d-sub{margin:16px auto 0;font-size:clamp(15px,1.5vw,18px);color:#98989f;line-height:1.5;max-width:540px}
+
+/* 3D Perspective Carousel Stage */
+.sk3d-vp{position:relative;perspective:1400px;perspective-origin:50% 46%;padding:26px 0 46px;contain:layout style}
+.sk3d-floor{position:absolute;left:50%;bottom:8px;width:min(780px,92%);height:84px;transform:translateX(-50%) rotateX(70deg);background:radial-gradient(ellipse,rgba(255,255,255,.2),rgba(255,255,255,.05) 45%,transparent 72%);pointer-events:none;transition:transform .4s cubic-bezier(.22,1,.36,1)}
+.sk3d-world{position:relative;min-height:368px;transform-style:preserve-3d;will-change:transform;transition:transform .18s ease-out}
+.sk3d-card{position:absolute;left:50%;top:50%;width:min(92vw,580px);min-height:348px;border-radius:28px;padding:26px 28px 22px;background:radial-gradient(380px circle at var(--spx) var(--spy),rgba(255,255,255,.11),transparent 70%),linear-gradient(155deg,#18181b 0%,#0c0c0e 58%,#111114 100%);border:1.5px solid rgba(255,255,255,.18);box-shadow:0 1px 0 rgba(255,255,255,.32) inset,0 40px 80px rgba(0,0,0,.86);display:flex;flex-direction:column;justify-content:space-between;gap:18px;transform-style:preserve-3d;backface-visibility:hidden;opacity:0;pointer-events:none;transition:transform .72s cubic-bezier(.22,1,.36,1),opacity .52s ease,border-color .4s ease,box-shadow .52s ease;transform:translate(-50%,-50%) translateZ(-420px) scale(.62)}
+.sk3d-card.is-active{opacity:1;pointer-events:auto;z-index:5;border-color:rgba(255,255,255,.38);box-shadow:0 1px 0 rgba(255,255,255,.46) inset,0 44px 90px rgba(0,0,0,.92),0 0 70px rgba(255,255,255,.09);transform:translate(-50%,-50%) translateZ(0) rotateY(0deg) scale(1)}
+.sk3d-card.is-prev,.sk3d-card.is-next{opacity:.52;pointer-events:auto;z-index:3;cursor:pointer;filter:brightness(.76)}
+.sk3d-card.is-prev{transform:translate(-50%,-50%) translateX(-76%) translateZ(-210px) rotateY(28deg) scale(.72)}
+.sk3d-card.is-next{transform:translate(-50%,-50%) translateX(76%) translateZ(-210px) rotateY(-28deg) scale(.72)}
+.sk3d-card.is-prev:hover{opacity:.82;transform:translate(-50%,-50%) translateX(-73%) translateZ(-170px) rotateY(22deg) scale(.76)}
+.sk3d-card.is-next:hover{opacity:.82;transform:translate(-50%,-50%) translateX(73%) translateZ(-170px) rotateY(-22deg) scale(.76)}
+.sk3d-card.is-far-l{opacity:0;transform:translate(-50%,-50%) translateX(-115%) translateZ(-360px) rotateY(42deg) scale(.54)}
+.sk3d-card.is-far-r{opacity:0;transform:translate(-50%,-50%) translateX(115%) translateZ(-360px) rotateY(-42deg) scale(.54)}
+.sk3d-ctop{display:flex;justify-content:space-between;align-items:center;gap:12px;transform:translateZ(18px)}
+.sk3d-ctag{font-size:10px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#d4d4d8}
+.sk3d-cstat{font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:4px 11px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.36);color:#fff;white-space:nowrap}
+.sk3d-cstat.is-learn{border-style:dashed;border-color:rgba(255,255,255,.65);background:rgba(255,255,255,.04)}
+.sk3d-ctitle{margin:0;font-size:clamp(22px,2.5vw,30px);font-weight:700;letter-spacing:-.035em;line-height:1.08;color:#fff;transform:translateZ(24px)}
+.sk3d-ctitle span{color:#8a8a91;font-weight:400}
+
+/* Inner 3D Floating Logo Tiles */
+.sk3d-tiles{display:grid;grid-template-columns:repeat(var(--cols,5),1fr);gap:11px;transform-style:preserve-3d}
+.sk3d-t{appearance:none;font:inherit;color:#fff;background:rgba(12,12,14,.92);border:1px solid rgba(255,255,255,.16);border-radius:18px;padding:16px 8px 13px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;text-align:center;cursor:pointer;transform:translateZ(20px);transition:transform .38s cubic-bezier(.22,1,.36,1),background .28s ease,color .28s ease,border-color .28s ease,box-shadow .38s ease;box-shadow:0 14px 26px rgba(0,0,0,.52)}
+.sk3d-t svg{width:30px;height:30px;display:block;flex-shrink:0}
+.sk3d-t b{font-size:12px;font-weight:700;line-height:1.15;letter-spacing:-.01em}
+.sk3d-t small{font-size:8.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#8a8a91}
+.sk3d-t:hover{transform:translateZ(42px) translateY(-6px);border-color:rgba(255,255,255,.58);box-shadow:0 24px 36px rgba(0,0,0,.68),0 0 24px rgba(255,255,255,.14)}
+.sk3d-t.on{background:#fff;color:#050505;border-color:#fff;transform:translateZ(50px) translateY(-8px);box-shadow:0 0 36px rgba(255,255,255,.32),0 24px 40px rgba(0,0,0,.72)}
+.sk3d-t.on small{color:#52525b}
+.sk3d-t.on .bw-f{fill:#050505}.sk3d-t.on .bw-s{stroke:#050505}.sk3d-t.on .bw-bg{fill:#ffffff}.sk3d-t.on .bw-inv{fill:#ffffff}.sk3d-t.on .bw-dim{fill:#52525b;stroke:#52525b}
+.sk3d-t.is-l{background:repeating-linear-gradient(-45deg,rgba(255,255,255,.05) 0 6px,rgba(255,255,255,.01) 6px 12px);border:1.5px dashed rgba(255,255,255,.52)}
+.sk3d-t.is-l.on{background:#fff;border:1.5px solid #fff}
+@keyframes skFloat{0%,100%{margin-top:0}50%{margin-top:-5px}}
+.sk3d.in .sk3d-card.is-active .sk3d-t:not(.on):nth-child(odd){animation:skFloat 5.2s ease-in-out infinite}
+.sk3d.in .sk3d-card.is-active .sk3d-t:not(.on):nth-child(even){animation:skFloat 5.2s ease-in-out -2.6s infinite}
+.sk3d-card.is-active .sk3d-t:hover{animation-play-state:paused}
+
+.sk3d-cfoot{display:flex;justify-content:space-between;align-items:center;gap:14px;padding-top:13px;border-top:1px solid rgba(255,255,255,.12);font-size:12.5px;color:#c7c7cc;transform:translateZ(18px)}
+.sk3d-cfoot b{color:#fff}
+.sk3d-proof{display:inline-flex;align-items:center;gap:5px;padding:6px 13px;border-radius:999px;background:#fff;color:#050505;font-size:11px;font-weight:800;white-space:nowrap;flex-shrink:0;transition:transform .25s ease}
+.sk3d-proof:hover{transform:translateY(-2px)}
+
+/* Prev/Next 3D Nav Arrows */
+.sk3d-arr{position:absolute;top:50%;z-index:9;width:44px;height:44px;margin-top:-22px;border-radius:50%;border:1px solid rgba(255,255,255,.32);background:#0c0c0e;color:#fff;font-size:18px;font-weight:700;cursor:pointer;display:grid;place-items:center;box-shadow:0 12px 28px rgba(0,0,0,.7);transition:background .25s,color .25s,transform .25s,border-color .25s}
+.sk3d-arr:hover{background:#fff;color:#050505;border-color:#fff;transform:scale(1.08)}
+.sk3d-prev{left:max(0px,calc(50% - 322px))}
+.sk3d-next{right:max(0px,calc(50% - 322px))}
+
+/* Bottom Keynote Chapter Scrubber */
+.sk3d-scrub{display:flex;justify-content:center;margin:0 auto 56px;max-width:100%;overflow-x:auto;padding:4px 0;-webkit-overflow-scrolling:touch}
+.sk3d-track{display:inline-flex;align-items:center;gap:4px;padding:6px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14)}
+.sk3d-step{appearance:none;background:none;border:0;color:#9a9aa2;font:inherit;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:9px 15px;border-radius:999px;cursor:pointer;white-space:nowrap;transition:background .28s ease,color .28s ease}
+.sk3d-step:hover{color:#fff}
+.sk3d-step.on{background:#fff;color:#050505}
+
+/* Complete 26-Skill Monochrome Logo Matrix */
+.sk3d-wall-h{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin:0 0 18px;padding-bottom:14px;border-bottom:1px solid rgba(255,255,255,.12)}
+.sk3d-wall-h h3{margin:0;font-size:clamp(22px,2.8vw,34px);font-weight:700;letter-spacing:-.035em;color:#fff}
+.sk3d-wall-h p{margin:4px 0 0;font-size:13.5px;color:#8e8e96}
+.sk3d-leg{display:flex;gap:16px;flex-wrap:wrap;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#d4d4d8}
+.sk3d-leg span{display:inline-flex;align-items:center;gap:7px}
+.sk3d-leg i{display:inline-block;width:9px;height:9px;border-radius:50%}
+.sk3d-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;perspective:1100px}
+.sk3d-g{appearance:none;font:inherit;color:#fff;background:linear-gradient(160deg,rgba(255,255,255,.065),rgba(255,255,255,.018));border:1px solid rgba(255,255,255,.13);border-radius:16px;padding:18px 12px 15px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;cursor:pointer;opacity:0;transform:rotateX(22deg) translateY(28px) scale(.94);transition:opacity .55s ease var(--d,0ms),transform .68s cubic-bezier(.22,1,.36,1) var(--d,0ms),background .25s ease,color .25s ease,border-color .25s ease,box-shadow .3s ease}
+.sk3d.in .sk3d-g{opacity:1;transform:rotateX(0) translateY(0) scale(1)}
+.sk3d.in.done .sk3d-g{transition-delay:0s}
+.sk3d.in .sk3d-g:hover{transform:translateY(-5px) translateZ(14px) rotateX(4deg);border-color:rgba(255,255,255,.46);box-shadow:0 18px 34px rgba(0,0,0,.62),0 0 22px rgba(255,255,255,.08)}
+.sk3d-g.on{background:#fff;color:#050505;border-color:#fff;box-shadow:0 0 28px rgba(255,255,255,.26)}
+.sk3d-g.on small{color:#52525b}
+.sk3d-g.on .bw-f{fill:#050505}.sk3d-g.on .bw-s{stroke:#050505}.sk3d-g.on .bw-bg{fill:#fff}.sk3d-g.on .bw-inv{fill:#fff}.sk3d-g.on .bw-dim{fill:#52525b;stroke:#52525b}
+.sk3d-g svg{width:28px;height:28px;display:block}
+.sk3d-g b{font-size:13px;font-weight:700;line-height:1.15}
+.sk3d-g small{font-size:9px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#8a8a91}
+.sk3d-g.is-l{background:repeating-linear-gradient(-45deg,rgba(255,255,255,.045) 0 6px,rgba(255,255,255,.01) 6px 12px);border:1.5px dashed rgba(255,255,255,.48)}
+.sk3d-g.is-l small{color:#e4e4e7}
+.sk3d-g.is-l.on{background:#fff;border:1.5px solid #fff}
+
+/* Bottom Row: DSA + 7 Mindset Skills */
+.sk3d-bot{display:grid;grid-template-columns:250px 1fr;gap:12px;margin-top:12px;align-items:stretch}
+.sk3d-dsa{flex-direction:row;text-align:left;justify-content:flex-start;padding:14px 18px;gap:12px}
+.sk3d-dsa b{display:block;font-size:14px}
+.sk3d-mind{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.13);border-radius:16px;padding:12px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.sk3d-mlbl{font-size:10px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:#d4d4d8;white-space:nowrap}
+.sk3d-mwrap{display:flex;flex-wrap:wrap;gap:7px}
+.sk3d-m{appearance:none;font:inherit;padding:7px 13px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.15);color:#e5e5ea;font-size:12px;font-weight:600;cursor:pointer;transition:transform .25s ease,background .25s ease,color .25s ease,border-color .25s ease}
+.sk3d-m:hover{transform:translateY(-2px);border-color:rgba(255,255,255,.5);color:#fff}
+.sk3d-m.hi,.sk3d-m.on{background:#fff;border-color:#fff;color:#050505;font-weight:800}
+
+/* Live Grid Detail Bar */
+.sk3d-bar{margin-top:14px;border:1px solid rgba(255,255,255,.14);border-radius:14px;background:rgba(255,255,255,.035);padding:12px 18px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;font-size:13px;color:#c7c7cc}
+.sk3d-bar strong{color:#fff;margin-right:8px}
+.sk3d-bar em{font-style:normal;font-size:10px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding:3px 9px;border-radius:999px;border:1px solid rgba(255,255,255,.32);color:#fff;white-space:nowrap}
+
+@media (max-width:1080px){
+.sk3d-grid{grid-template-columns:repeat(3,1fr)}
+.sk3d-bot{grid-template-columns:1fr}
+.sk3d-card.is-prev,.sk3d-card.is-next{opacity:0;pointer-events:none}
+.sk3d-prev{left:6px}.sk3d-next{right:6px}
+}
+@media (max-width:700px){
+.sk3d{padding:86px 18px 80px}
+.sk3d-head{margin-bottom:26px}
+.sk3d-vp{padding:16px 0 30px}
+.sk3d-world{min-height:420px}
+.sk3d-card{padding:20px 18px 18px;min-height:390px}
+.sk3d-tiles{grid-template-columns:repeat(2,1fr)}
+.sk3d-tiles .sk3d-t:last-child:nth-child(odd){grid-column:1/-1;flex-direction:row;justify-content:center;padding:12px 16px}
+.sk3d-t{padding:13px 8px 11px;gap:6px}
+.sk3d-t svg{width:24px;height:24px}
+.sk3d-arr{top:auto;bottom:-4px;margin-top:0;width:40px;height:40px}
+.sk3d-prev{left:calc(50% - 50px)}.sk3d-next{right:calc(50% - 50px)}
+.sk3d-scrub{margin:20px auto 40px}
+.sk3d-step{padding:8px 12px;font-size:10px}
+.sk3d-grid{grid-template-columns:repeat(2,1fr);gap:10px}
+.sk3d-cfoot{flex-direction:column;align-items:flex-start}
+}
+@media (prefers-reduced-motion:reduce){
+.sk3d-card,.sk3d-g,.sk3d-t,.sk3d-world{transition:none!important;animation:none!important}
+.sk3d-g{opacity:1;transform:none}
+.sk3d-card.is-prev,.sk3d-card.is-next{opacity:0;pointer-events:none}
+}
 </style>
 </head>
 <body class="ld">
@@ -713,17 +799,30 @@ body.pdo{overflow:hidden}
 <div class="sk" id="sk" role="list" aria-label="Notes about SohaN"></div>
 <div class="abi"><h2 class="gt gl">ABOUT</h2><div class="card" id="cd"><div class="beam"></div><div class="cut ac" role="img" aria-label="Portrait of SohaN standing in a checked shirt over a black t-shirt"></div></div><h2 class="gt gr">ME</h2></div>
 </section>
-<section id="skills" class="fss"><div class="fsi">
-<div class="k">Skills &amp; Technologies</div><h2>What I work with</h2>
-<p class="fsp">Turning curiosity into ideas, and ideas into projects. These are the skills and tools I have actually used or am learning right now.</p>
-<div class="fsl" aria-hidden="true"><span class="on"><i></i>Hands-on or used in my projects</span><span class="off"><i></i>Still learning</span></div>
-<div class="fsg">
-<div class="fsz"><div class="fsh"><b>Web &amp; Frontend</b><em>01</em></div><p class="fssub">Hands-on</p><ul class="fsf"><li class="fst sh-b1" style="--b:#ffd23f;--r:-2.5deg;--y:-3px;--a:-2.4s;--d:0ms"><span class="si">HTML</span></li><li class="fst sh-ticket" style="--b:#5eead4;--r:-6.3deg;--y:-4px;--a:-2.2s;--d:70ms"><span class="si">CSS</span></li><li class="fst sh-flag" style="--b:#ff8fb1;--r:-6.2deg;--y:9px;--a:-1.3s;--d:140ms"><span class="si">JavaScript</span></li><li class="fst sh-b2" style="--b:#a78bfa;--r:-5.8deg;--y:6px;--a:-0.4s;--d:210ms"><span class="si">React</span></li><li class="fst sh-fold" style="--b:#7dd3fc;--r:-5.7deg;--y:6px;--a:-0.4s;--d:280ms"><span class="si">Responsive Design</span></li></ul></div>
-<div class="fsz"><div class="fsh"><b>Programming</b><em>02</em></div><p class="fssub">Learning &amp; developing</p><ul class="fsf"><li class="fst off sh-circ" style="--b:#bef264;--r:0.9deg;--y:0px;--a:-3.8s;--d:350ms"><span class="si">C</span></li><li class="fst off sh-b1" style="--b:#ff9f43;--r:1.2deg;--y:-6px;--a:-3.5s;--d:420ms"><span class="si">Python</span></li><li class="fst off sh-pill" style="--b:#f472b6;--r:-1.4deg;--y:0px;--a:-0.3s;--d:490ms"><span class="si">Data Structures &amp; Algorithms</span></li></ul></div>
-<div class="fsz"><div class="fsh"><b>AI &amp; Development Tools</b><em>03</em></div><p class="fssub">My building workflow</p><ul class="fsf"><li class="fst sh-ticket" style="--b:#67e8f9;--r:5.0deg;--y:2px;--a:-2.5s;--d:560ms"><span class="si">Google AI Studio</span></li><li class="fst sh-b3" style="--b:#fca5a5;--r:0.6deg;--y:2px;--a:-3.4s;--d:630ms"><span class="si">Claude</span></li><li class="fst sh-tape" style="--b:#c4b5fd;--r:2.5deg;--y:-4px;--a:-3.5s;--d:700ms"><span class="si">Prompt Engineering</span></li><li class="fst sh-b2" style="--b:#86efac;--r:1.9deg;--y:4px;--a:-0.6s;--d:770ms"><span class="si">Vibe Coding</span></li><li class="fst sh-flag" style="--b:#fbbf24;--r:3.0deg;--y:-6px;--a:-3.7s;--d:840ms"><span class="si">Git &amp; GitHub</span></li><li class="fst sh-sq" style="--b:#60a5fa;--r:-0.1deg;--y:6px;--a:-4.7s;--d:910ms"><span class="si">Vercel</span></li></ul></div>
-<div class="fsz"><div class="fsh"><b>Backend &amp; Database</b><em>04</em></div><p class="fssub">Used in my projects</p><ul class="fsf"><li class="fst sh-b1" style="--b:#fb7185;--r:-0.5deg;--y:7px;--a:-2.2s;--d:980ms"><span class="si">Supabase</span></li><li class="fst sh-fold" style="--b:#2dd4bf;--r:-3.5deg;--y:-2px;--a:-4.2s;--d:1050ms"><span class="si">Authentication</span></li><li class="fst sh-tape" style="--b:#d9f99d;--r:-3.6deg;--y:2px;--a:-3.2s;--d:1120ms"><span class="si">Database Management</span></li><li class="fst sh-flag" style="--b:#fdba74;--r:5.3deg;--y:7px;--a:-1.7s;--d:1190ms"><span class="si">API Integration</span></li><li class="fst sh-ticket" style="--b:#e879f9;--r:6.7deg;--y:-4px;--a:-3.1s;--d:1260ms"><span class="si">Express.js</span></li></ul></div>
-<div class="fsz"><div class="fsh"><b>Personal &amp; Creative Skills</b><em>05</em></div><p class="fssub">How I work</p><ul class="fsf"><li class="fst sh-b2" style="--b:#a5f3fc;--r:-4.7deg;--y:3px;--a:-0.9s;--d:1330ms"><span class="si">Problem Solving</span></li><li class="fst sh-tape" style="--b:#fde68a;--r:-0.2deg;--y:-6px;--a:-5.8s;--d:1400ms"><span class="si">Creative Thinking</span></li><li class="fst sh-pill" style="--b:#f0abfc;--r:-5.9deg;--y:3px;--a:-2.0s;--d:1470ms"><span class="si">Teamwork</span></li><li class="fst sh-fold" style="--b:#93c5fd;--r:-2.1deg;--y:8px;--a:-3.5s;--d:1540ms"><span class="si">Communication</span></li><li class="fst sh-b3" style="--b:#bbf7d0;--r:-0.6deg;--y:-5px;--a:-5.7s;--d:1600ms"><span class="si">Leadership</span></li><li class="fst sh-ticket" style="--b:#fecaca;--r:-0.4deg;--y:-5px;--a:-0.4s;--d:1600ms"><span class="si">Project Planning</span></li><li class="fst sh-flag" style="--b:#99f6e4;--r:2.8deg;--y:7px;--a:-1.7s;--d:1600ms"><span class="si">Continuous Learning</span></li></ul></div>
-</div></div></section>
+<section id="skills" class="sk3d" aria-label="Skills and technologies"><div class="sk3d-in">
+<div class="sk3d-head">
+<div class="sk3d-ey"><i></i>02 · Capabilities &amp; Stack</div>
+<h2>Built with modern tools.</h2>
+<p class="sk3d-sub">Explore the 3D showcase or scan the full monochrome logo grid below — every real tool I ship with or am learning right now.</p>
+</div>
+<div class="sk3d-vp" id="sk3dVp">
+<div class="sk3d-floor" aria-hidden="true"></div>
+<button class="sk3d-arr sk3d-prev" id="skPrev" type="button" aria-label="Previous skill chapter">‹</button>
+<div class="sk3d-world" id="skWorld"></div>
+<button class="sk3d-arr sk3d-next" id="skNext" type="button" aria-label="Next skill chapter">›</button>
+</div>
+<div class="sk3d-scrub" role="tablist" aria-label="Skill chapters" id="skScrub"></div>
+<div class="sk3d-wall-h">
+<div><h3>Every logo, pure monochrome.</h3><p>Click any tile or trait below to inspect details and project usage.</p></div>
+<div class="sk3d-leg" aria-hidden="true"><span><i style="background:#fff"></i>16 Tech Hands-on</span><span><i style="border:1.5px dashed rgba(255,255,255,.7)"></i>3 Learning</span><span><i style="background:#a1a1aa"></i>7 Mindset</span></div>
+</div>
+<div class="sk3d-grid" id="skGrid"></div>
+<div class="sk3d-bot">
+<button class="sk3d-g sk3d-dsa is-l" id="skDsa" type="button" data-sk="dsa"></button>
+<div class="sk3d-mind"><span class="sk3d-mlbl">Mindset · 07</span><div class="sk3d-mwrap" id="skMind"></div></div>
+</div>
+<div class="sk3d-bar" id="skBar" role="status" aria-live="polite"><div><strong>React</strong>Component UIs, interactive views &amp; responsive student web apps · Pragati &amp; Portfolio</div><em>Hands-on</em></div>
+</div></section>
 <section id="experience" class="pin ex"><div class="st"><div class="bgt" id="bgt">IDEAS INTO PROJECTS</div>
 <div class="trk" id="xt">
 <div class="p0"><div class="k">Education &amp; Experience</div><h2 class="gt">WHERE<br>I’VE BEEN</h2><p>My education, work and the communities that shaped how I learn and build.</p></div>
@@ -1164,8 +1263,176 @@ route();
 })();
 </script>
 <script>
-(function(){var s=document.getElementById('skills');if(!s)return;
-new IntersectionObserver(function(e,o){if(e[0].isIntersecting){s.classList.add('in');setTimeout(function(){s.classList.add('done');},2600);o.disconnect();}},{threshold:.12}).observe(s);})();
+(function(){
+var sec=document.getElementById('skills'),vp=document.getElementById('sk3dVp'),world=document.getElementById('skWorld'),scrub=document.getElementById('skScrub'),grid=document.getElementById('skGrid'),dsaBtn=document.getElementById('skDsa'),mindWrap=document.getElementById('skMind'),bar=document.getElementById('skBar');
+if(!sec||!world||!scrub||!grid||!mindWrap||!bar)return;
+var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches,fine=matchMedia('(hover: hover) and (pointer: fine)').matches;
+var I={
+html:'<svg viewBox="0 0 24 24" aria-hidden="true"><path class="bw-f" d="M4 3l1.5 16.5L12 21.5l6.5-2L20 3H4z" fill="#fff"/><path class="bw-inv" d="M7.5 7.5h9l-.3 2.5h-6l.2 2.2h5.5l-.5 5.2-3.4 1-3.4-1-.2-2.6h2.2l.1 1 1.3.4 1.3-.4.2-1.8H7.9L7.5 7.5z" fill="#050505"/></svg>',
+css:'<svg viewBox="0 0 24 24" aria-hidden="true"><path class="bw-dim" d="M4 3l1.5 16.5L12 21.5l6.5-2L20 3H4z" fill="#d4d4d8"/><path class="bw-inv" d="M7.5 7.5h9l-.3 2.5H9.2l.2 2h6.5l-.5 5.3-3.4 1-3.4-1-.2-2.4h2.1l.1.9 1.4.4 1.4-.4.2-1.7H7.7l-.2-6.6z" fill="#050505"/></svg>',
+js:'<svg viewBox="0 0 24 24" aria-hidden="true"><rect class="bw-f" x="2" y="2" width="20" height="20" rx="4" fill="#fff"/><text class="bw-inv" x="19" y="19" text-anchor="end" font-size="11" font-weight="900" fill="#050505" font-family="sans-serif">JS</text></svg>',
+react:'<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle class="bw-f" cx="12" cy="12" r="2.1" fill="#fff"/><ellipse class="bw-s" cx="12" cy="12" rx="10" ry="3.9" stroke="#fff" stroke-width="1.6"/><ellipse class="bw-s" cx="12" cy="12" rx="10" ry="3.9" stroke="#fff" stroke-width="1.6" transform="rotate(60 12 12)"/><ellipse class="bw-s" cx="12" cy="12" rx="10" ry="3.9" stroke="#fff" stroke-width="1.6" transform="rotate(120 12 12)"/></svg>',
+resp:'<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect class="bw-s" x="2" y="5" width="14" height="10" rx="2" stroke="#fff" stroke-width="1.8"/><rect class="bw-s bw-bg" x="14" y="10" width="8" height="10" rx="1.6" fill="#0d0d0d" stroke="#fff" stroke-width="1.8"/></svg>',
+vercel:'<svg viewBox="0 0 24 24" aria-hidden="true"><path class="bw-f" d="M12 3l10 18H2L12 3z" fill="#fff"/></svg>',
+aistudio:'<svg viewBox="0 0 24 24" aria-hidden="true"><path class="bw-f" d="M12 2c.7 5.6 4.4 9.3 10 10-5.6.7-9.3 4.4-10 10-.7-5.6-4.4-9.3-10-10 5.6-.7 9.3-4.4 10-10z" fill="#fff"/></svg>',
+claude:'<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><g class="bw-s" stroke="#fff" stroke-width="2.2" stroke-linecap="round"><line x1="12" y1="3" x2="12" y2="21"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="5.6" y1="5.6" x2="18.4" y2="18.4"/><line x1="18.4" y1="5.6" x2="5.6" y2="18.4"/></g></svg>',
+prompt:'<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect class="bw-s" x="3" y="4" width="18" height="16" rx="3" stroke="#e4e4e7" stroke-width="2"/><path class="bw-s" d="M7 9l3 3-3 3M13 15h4" stroke="#e4e4e7" stroke-width="2" stroke-linecap="round"/></svg>',
+vibe:'<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path class="bw-s" d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 5l-3 14" stroke="#e4e4e7" stroke-width="2" stroke-linecap="round"/></svg>',
+git:'<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle class="bw-f bw-s" cx="6" cy="6" r="2.2" fill="#fff" stroke="#fff"/><circle class="bw-f bw-s" cx="18" cy="6" r="2.2" fill="#fff" stroke="#fff"/><circle class="bw-f bw-s" cx="6" cy="18" r="2.2" fill="#fff" stroke="#fff"/><path class="bw-s" d="M6 8.2v7.6M18 8.2c0 4.8-12 3.2-12 7.6" stroke="#d4d4d8" stroke-width="1.8"/></svg>',
+supabase:'<svg viewBox="0 0 24 24" aria-hidden="true"><path class="bw-f" d="M13.5 2L4 14h7.2l-1.2 8 10-12.2h-7.2L13.5 2z" fill="#fff"/></svg>',
+express:'<svg viewBox="0 0 24 24" aria-hidden="true"><rect class="bw-f" x="2" y="2" width="20" height="20" rx="5" fill="#18181b" stroke="rgba(255,255,255,.45)"/><text class="bw-inv" x="12" y="15.5" text-anchor="middle" font-size="9.5" font-weight="800" fill="#fff" font-family="sans-serif">ex</text></svg>',
+auth:'<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect class="bw-s" x="5" y="11" width="14" height="9" rx="2" stroke="#e4e4e7" stroke-width="2"/><path class="bw-s" d="M8 11V8a4 4 0 0 1 8 0v3" stroke="#e4e4e7" stroke-width="2"/></svg>',
+db:'<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><ellipse class="bw-s" cx="12" cy="6" rx="7" ry="3" stroke="#e4e4e7" stroke-width="2"/><path class="bw-s" d="M5 6v12c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12c0 1.7 3.1 3 7 3s7-1.3 7-3" stroke="#e4e4e7" stroke-width="2"/></svg>',
+api:'<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle class="bw-s" cx="6" cy="12" r="2.5" stroke="#e4e4e7" stroke-width="2"/><circle class="bw-s" cx="18" cy="6" r="2.5" stroke="#e4e4e7" stroke-width="2"/><circle class="bw-s" cx="18" cy="18" r="2.5" stroke="#e4e4e7" stroke-width="2"/><path class="bw-s" d="M8.5 11L15.5 7M8.5 13L15.5 17" stroke="#e4e4e7" stroke-width="2"/></svg>',
+c:'<svg viewBox="0 0 24 24" aria-hidden="true"><polygon class="bw-s" points="12,2 21,7 21,17 12,22 3,17 3,7" fill="none" stroke="#fff" stroke-width="1.8"/><text class="bw-f" x="12" y="16" text-anchor="middle" font-size="11.5" font-weight="900" fill="#fff" font-family="sans-serif">C</text></svg>',
+python:'<svg viewBox="0 0 24 24" aria-hidden="true"><path class="bw-f" d="M12 2.5c-3 0-4.5 1.3-4.5 3.6v2.2h5V9H6C3.8 9 2.5 10.6 2.5 13.4c0 2.5 1.1 3.9 3 4.1V15c0-2 1.5-3.4 3.6-3.4h4.7c1.5 0 2.7-1.1 2.7-2.6V6.1c0-2.3-1.5-3.6-4.5-3.6z" fill="#fff"/><path class="bw-dim" d="M12 21.5c3 0 4.5-1.3 4.5-3.6v-2.2h-5V15h6.5c2.2 0 3.5-1.6 3.5-4.4 0-2.5-1.1-3.9-3-4.1V9c0 2-1.5 3.4-3.6 3.4H10.2c-1.5 0-2.7 1.1-2.7 2.6v2.9c0 2.3 1.5 3.6 4.5 3.6z" fill="#a1a1aa"/><circle class="bw-inv" cx="9.8" cy="5.5" r="0.9" fill="#050505"/><circle class="bw-inv" cx="14.2" cy="18.5" r="0.9" fill="#050505"/></svg>',
+dsa:'<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle class="bw-s" cx="12" cy="5" r="2.4" stroke="#fff" stroke-width="2"/><circle class="bw-s" cx="6" cy="18" r="2.4" stroke="#fff" stroke-width="2"/><circle class="bw-s" cx="18" cy="18" r="2.4" stroke="#fff" stroke-width="2"/><path class="bw-s" d="M10.8 7.2L7 15.8M13.2 7.2L17 15.8" stroke="#fff" stroke-width="2"/></svg>',
+mind:'<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path class="bw-s" d="M12 3l2.4 5.6L20 11l-5.6 2.4L12 19l-2.4-5.6L4 11l5.6-2.4L12 3z" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/></svg>'
+};
+var SK={
+html:{n:'HTML5',c:'Frontend',s:'Hands-on',d:'Semantic structure and accessible markup across web builds.',p:'Portfolio · TenderPack',h:'#works',l:false},
+css:{n:'CSS3',c:'Frontend',s:'Hands-on',d:'Responsive layouts, modern motion, and custom visual systems.',p:'Portfolio · Pragati',h:'#works',l:false},
+js:{n:'JavaScript',c:'Frontend',s:'Hands-on',d:'Core interactivity, DOM logic, and browser API workflows.',p:'Portfolio · TenderPack',h:'#works',l:false},
+react:{n:'React',c:'Frontend',s:'Hands-on',d:'Component UIs, interactive views & responsive student web apps.',p:'Pragati · Portfolio',h:'#pragati',l:false},
+resp:{n:'Responsive Design',c:'UI Design',s:'Hands-on',d:'Mobile-first interfaces crafted to feel crisp on every screen.',p:'All Live Sites',h:'#works',l:false},
+vercel:{n:'Vercel',c:'Deploy',s:'Hands-on',d:'Zero-config deployments, previews & live production hosting.',p:'All Live Sites',h:'#works',l:false},
+aistudio:{n:'Google AI Studio',c:'AI Tools',s:'Hands-on',d:'Gemini-powered rapid prototyping & AI feature building.',p:'Parodorshi · Pragati',h:'#parodorshi',l:false},
+claude:{n:'Claude',c:'AI Tools',s:'Hands-on',d:'Daily engineering, debugging, and creative problem-solving.',p:'Daily Workflow',h:'#works',l:false},
+prompt:{n:'Prompt Engineering',c:'AI Tools',s:'Hands-on',d:'Structured prompting to turn ideas into working prototypes.',p:'AI Dev Fest 2026',h:'#achievements',l:false},
+vibe:{n:'Vibe Coding',c:'AI Flow',s:'Hands-on',d:'Fast idea-to-live-product iteration with AI-assisted coding.',p:'TenderPack · AI Dev Fest',h:'#achievements',l:false},
+git:{n:'Git & GitHub',c:'Version Ctrl',s:'Hands-on',d:'Branching, pull requests, and clean project history tracking.',p:'github.com/akrsohan',h:'https://github.com/akrsohan',l:false},
+supabase:{n:'Supabase',c:'Backend & DB',s:'Hands-on',d:'Relational database tables, auth & live backend APIs.',p:'Pragati · Parodorshi',h:'#pragati',l:false},
+express:{n:'Express.js',c:'Backend',s:'Hands-on',d:'Lightweight REST API servers connecting client & AI services.',p:'Pragati',h:'#pragati',l:false},
+auth:{n:'Authentication',c:'Backend',s:'Hands-on',d:'User sign-in, session handling & protected app routes.',p:'Pragati · Parodorshi',h:'#parodorshi',l:false},
+db:{n:'Database Management',c:'Database',s:'Hands-on',d:'Structuring schemas, queries & organized content tables.',p:'Pragati · Parodorshi',h:'#parodorshi',l:false},
+api:{n:'API Integration',c:'Backend',s:'Hands-on',d:'Wiring external APIs and AI endpoints cleanly into web apps.',p:'Pragati',h:'#pragati',l:false},
+c:{n:'C',c:'Learning',s:'Still learning',d:'Core programming fundamentals through DIU CSE coursework.',p:'DIU Coursework',h:'#experience',l:true},
+python:{n:'Python',c:'Learning',s:'Still learning',d:'Building logic, scripting & problem-solving confidence.',p:'Learning & Practice',h:'#experience',l:true},
+dsa:{n:'Data Structures & Algorithms',c:'Learning',s:'Still learning',d:'Actively practicing DSA with peers inside CSE ELITE.',p:'DIU · CSE ELITE',h:'#experience',l:true},
+psolve:{n:'Problem Solving',c:'Mindset',s:'Hands-on',d:'Breaking down tricky ideas into clear, buildable steps.',p:'CSE ELITE',h:'#experience',l:false},
+creative:{n:'Creative Thinking',c:'Mindset',s:'Hands-on',d:'Experimenting with bold layouts, concepts & original projects.',p:'Portfolio',h:'#home',l:false},
+teamwork:{n:'Teamwork',c:'Mindset',s:'Hands-on',d:'Collaborating on student platforms & competition builds.',p:'DIU Competitions',h:'#achievements',l:false},
+comm:{n:'Communication',c:'Mindset',s:'Hands-on',d:'Clear technical notes, presentations & peer mentoring.',p:'CSE ELITE',h:'#experience',l:false},
+lead:{n:'Leadership',c:'Mindset',s:'Hands-on',d:'Organizing CSE ELITE, a coding community of ~50 students.',p:'Community Organizer',h:'#experience',l:false},
+plan:{n:'Project Planning',c:'Mindset',s:'Hands-on',d:'Turning rough ideas into scoped, shipped web projects.',p:'Pragati · Parodorshi',h:'#works',l:false},
+growth:{n:'Continuous Learning',c:'Mindset',s:'Hands-on',d:'Shipping fast, learning openly & improving every build.',p:'Always Building',h:'#experience',l:false}
+};
+var CH=[
+{tab:'01 Frontend',tag:'Chapter 01 · Web & Frontend',title:'Crafted for ',sub:'every screen.',stat:'● Hands-on · 5 Skills',learn:false,keys:['html','css','js','react','resp'],def:'react'},
+{tab:'★ Core Stack',tag:'Active 3D Stage · Core Stack',title:'Five tools I ship with. ',sub:'Every day.',stat:'● Hands-on · Shipped',learn:false,keys:['react','js','supabase','aistudio','vercel'],def:'react'},
+{tab:'02 AI Tools',tag:'Chapter 02 · AI & Dev Tools',title:'Built at ',sub:'idea speed.',stat:'● Workflow · 6 Skills',learn:false,keys:['aistudio','claude','prompt','vibe','git','vercel'],def:'aistudio'},
+{tab:'03 Backend',tag:'Chapter 03 · Backend & DB',title:'Data, auth & ',sub:'real APIs.',stat:'● Projects · 5 Skills',learn:false,keys:['supabase','express','auth','db','api'],def:'supabase'},
+{tab:'04 Learning',tag:'Chapter 04 · Foundations',title:'Actively ',sub:'leveling up.',stat:'○ Still Learning · 3',learn:true,keys:['c','python','dsa'],def:'dsa'},
+{tab:'05 Mindset',tag:'Chapter 05 · How I Work',title:'Beyond just ',sub:'syntax.',stat:'★ Core Traits · 7',learn:false,keys:['psolve','creative','teamwork','comm','lead','plan','growth'],def:'lead'}
+];
+var cur=1,cards=[],tabs=[],barStrong=bar.querySelector('strong'),barEm=bar.querySelector('em'),barDiv=bar.querySelector('div');
+function setBar(k){
+var s=SK[k];if(!s)return;
+barStrong.textContent=s.n;
+barDiv.textContent='';
+barDiv.appendChild(barStrong);
+barDiv.appendChild(document.createTextNode(s.d+' · '+s.p));
+barEm.textContent=s.l?'○ Still learning':'● '+s.s;
+[].slice.call(sec.querySelectorAll('.sk3d-g,.sk3d-m')).forEach(function(el){el.classList.toggle('on',el.getAttribute('data-sk')===k);});
+}
+CH.forEach(function(ch,i){
+var b=document.createElement('button');b.type='button';b.className='sk3d-step';b.setAttribute('role','tab');b.setAttribute('aria-selected','false');b.textContent=ch.tab;
+b.addEventListener('click',function(){go(i);});
+scrub.appendChild(b);tabs.push(b);
+var c=document.createElement('article');c.className='sk3d-card';c.setAttribute('role','tabpanel');
+var cols=ch.keys.length>=6?3:(ch.keys.length===3?3:ch.keys.length);
+var head=document.createElement('div');head.className='sk3d-ctop';
+var tg=document.createElement('span');tg.className='sk3d-ctag';tg.textContent=ch.tag;
+var st=document.createElement('span');st.className='sk3d-cstat'+(ch.learn?' is-learn':'');st.textContent=ch.stat;
+head.appendChild(tg);head.appendChild(st);
+var h3=document.createElement('h3');h3.className='sk3d-ctitle';h3.appendChild(document.createTextNode(ch.title));
+var sp=document.createElement('span');sp.textContent=ch.sub;h3.appendChild(sp);
+var gridEl=document.createElement('div');gridEl.className='sk3d-tiles';gridEl.style.setProperty('--cols',String(cols));
+var foot=document.createElement('div');foot.className='sk3d-cfoot';
+var ftTxt=document.createElement('span');var ftB=document.createElement('b');ftTxt.appendChild(ftB);var ftTail=document.createTextNode('');ftTxt.appendChild(ftTail);
+var ftLnk=document.createElement('a');ftLnk.className='sk3d-proof';
+foot.appendChild(ftTxt);foot.appendChild(ftLnk);
+function pick(k){
+var s=SK[k];if(!s)return;
+[].slice.call(gridEl.children).forEach(function(t){var on=t.getAttribute('data-sk')===k;t.classList.toggle('on',on);t.setAttribute('aria-pressed',on?'true':'false');});
+ftB.textContent=s.n;ftTail.nodeValue=' · '+s.d;
+ftLnk.textContent=s.p+' ↗';ftLnk.setAttribute('href',s.h);
+if(s.h.indexOf('http')===0){ftLnk.target='_blank';ftLnk.rel='noopener';}else{ftLnk.removeAttribute('target');ftLnk.removeAttribute('rel');}
+setBar(k);
+}
+ch.keys.forEach(function(k){
+var s=SK[k],btn=document.createElement('button');btn.type='button';btn.className='sk3d-t'+(s.l?' is-l':'');btn.setAttribute('data-sk',k);btn.setAttribute('aria-pressed','false');
+btn.innerHTML=(I[k]||I.mind)+'<b>'+s.n.replace('Google AI Studio','AI Studio').replace('Data Structures & Algorithms','DSA').replace('Responsive Design','Responsive').replace('Database Management','DB Mgmt').replace('Prompt Engineering','Prompt Eng.').replace('Continuous Learning','Growth').replace('Project Planning','Planning').replace('Creative Thinking','Creativity').replace('Problem Solving','Solving')+'</b><small>'+s.c+'</small>';
+btn.addEventListener('click',function(e){if(i!==cur){e.stopPropagation();go(i);}pick(k);});
+gridEl.appendChild(btn);
+});
+c.appendChild(head);c.appendChild(h3);c.appendChild(gridEl);c.appendChild(foot);
+c.addEventListener('click',function(){if(i!==cur)go(i);});
+pick(ch.def);
+world.appendChild(c);cards.push(c);
+});
+var prevBtn=document.getElementById('skPrev'),nextBtn=document.getElementById('skNext');
+if(prevBtn)prevBtn.addEventListener('click',function(){go((cur-1+CH.length)%CH.length);});
+if(nextBtn)nextBtn.addEventListener('click',function(){go((cur+1)%CH.length);});
+function go(idx){
+cur=idx;var n=CH.length;
+cards.forEach(function(c,i){
+c.classList.remove('is-active','is-prev','is-next','is-far-l','is-far-r');
+var diff=(i-cur+n)%n;
+if(diff===0){c.classList.add('is-active');c.setAttribute('aria-hidden','false');}
+else if(diff===n-1){c.classList.add('is-prev');c.setAttribute('aria-hidden','true');}
+else if(diff===1){c.classList.add('is-next');c.setAttribute('aria-hidden','true');}
+else if(diff>n/2){c.classList.add('is-far-l');c.setAttribute('aria-hidden','true');}
+else{c.classList.add('is-far-r');c.setAttribute('aria-hidden','true');}
+});
+tabs.forEach(function(t,i){var on=i===cur;t.classList.toggle('on',on);t.setAttribute('aria-selected',on?'true':'false');});
+}
+go(1);
+scrub.addEventListener('keydown',function(e){if(e.key==='ArrowRight')go((cur+1)%CH.length);else if(e.key==='ArrowLeft')go((cur-1+CH.length)%CH.length);});
+/* Build Complete 18-Tile Logo Grid + DSA + 7 Mindset Pills */
+var gridKeys=['html','css','js','react','resp','vercel','aistudio','claude','prompt','vibe','git','supabase','express','auth','db','api','c','python'];
+gridKeys.forEach(function(k,idx){
+var s=SK[k],b=document.createElement('button');b.type='button';b.className='sk3d-g'+(s.l?' is-l':'');b.setAttribute('data-sk',k);b.style.setProperty('--d',(idx*32)+'ms');
+b.innerHTML=(I[k]||I.mind)+'<b>'+s.n.replace('Responsive Design','Responsive').replace('Database Management','DB Mgmt').replace('Prompt Engineering','Prompt Eng.')+'</b><small>'+(s.l?'○ Learning':s.c)+'</small>';
+b.addEventListener('click',function(){setBar(k);});
+grid.appendChild(b);
+});
+if(dsaBtn){
+dsaBtn.innerHTML=I.dsa+'<div><b>DSA</b><small>○ Learning · Data Struct.</small></div>';
+dsaBtn.addEventListener('click',function(){setBar('dsa');});
+}
+['psolve','creative','teamwork','comm','lead','plan','growth'].forEach(function(k){
+var s=SK[k],b=document.createElement('button');b.type='button';b.className='sk3d-m'+(k==='lead'?' hi':'');b.setAttribute('data-sk',k);
+b.textContent=(k==='lead'?'★ ':'')+s.n.replace('Continuous Learning','Growth').replace('Project Planning','Planning');
+b.addEventListener('click',function(){setBar(k);});
+mindWrap.appendChild(b);
+});
+setBar('react');
+/* Reveal Observer */
+new IntersectionObserver(function(es,o){if(es[0].isIntersecting){sec.classList.add('in');setTimeout(function(){sec.classList.add('done');},1200);o.disconnect();}},{threshold:.12}).observe(sec);
+/* 3D Scroll-Driven Tilt + Desktop Pointer 3D Parallax (zero layout thrash!) */
+if(!reduce){
+var vis=false,sx=0,sy=0,sr=0,raf=0;
+function apply3d(){raf=0;if(!vis)return;world.style.transform='rotateX('+(sr+sy*-6).toFixed(2)+'deg) rotateY('+(sx*8).toFixed(2)+'deg)';}
+function sched(){if(!raf&&vis)raf=requestAnimationFrame(apply3d);}
+new IntersectionObserver(function(es){vis=es[0].isIntersecting;if(vis)sched();}).observe(sec);
+addEventListener('scroll',function(){
+if(!vis)return;
+var r=sec.getBoundingClientRect(),p=Math.max(-1,Math.min(1,(innerHeight*.5-(r.top+Math.min(r.height,innerHeight)*.5))/innerHeight));
+sr=p*7;sched();
+},{passive:true});
+if(fine&&vp){
+vp.addEventListener('pointermove',function(e){
+var r=vp.getBoundingClientRect();
+sx=(e.clientX-r.left)/r.width-.5;sy=(e.clientY-r.top)/r.height-.5;
+sec.style.setProperty('--spx',((sx+.5)*100).toFixed(1)+'%');
+sec.style.setProperty('--spy',((sy+.5)*100).toFixed(1)+'%');
+sched();
+},{passive:true});
+vp.addEventListener('pointerleave',function(){sx=0;sy=0;sched();},{passive:true});
+}
+}
+})();
 </script>
 <div class="lb2" id="lb" role="dialog" aria-modal="true" aria-label="Certificate viewer" aria-hidden="true"><button class="lbx" id="lbx" type="button" aria-label="Close certificate">✕</button><img id="lbi" alt=""></div>
 <script>
